@@ -13,9 +13,9 @@ DCM-Controller は DCM を置き換えるものではありません。DCM の�
 
 配布ZIPは [Releases](https://github.com/soury250750/DCM-Controller-Release/releases) から入手できます。
 
-初回配布版：**v0.9.0-beta.1**（EXEの画面上のバージョン表記は `v0.9.0-dev-r2-r2`、Bridge は `0.0.30`）。
+最新配布版：**v0.9.0-beta.2**（EXEの画面上のバージョン表記は `v0.9.0-beta.2-dev-r1`、Bridge は `0.0.30`）。
 
-[**DCM-Controller_v0.9.0-beta.1.zip をダウンロード**](https://github.com/soury250750/DCM-Controller-Release/releases/download/v0.9.0-beta.1/DCM-Controller_v0.9.0-beta.1.zip)
+[**DCM-Controller_v0.9.0-beta.2.zip をダウンロード**](https://github.com/soury250750/DCM-Controller-Release/releases/download/v0.9.0-beta.2/DCM-Controller_v0.9.0-beta.2.zip)
 
 Release の Assets にある配布ZIPを使用してください。GitHub が自動生成する「Source code (zip)」はツールの配布ZIPではありません。
 
@@ -29,7 +29,7 @@ Release の Assets にある配布ZIPを使用してください。GitHub が自
 | ANM素材ブラウザ | DCMのANMリストや外部ANMの検索・管理。対応する公式ANMのゲーム内試写 |
 | 音楽・拍グリッド | WAV/OGGの波形表示（OGGは別途FFmpegが必要）、BPM・拍子・小節表示 |
 | ゲーム連携 | 楽曲の再生・一時停止・再開・停止・指定位置からの再生、カメラ・Pose・表情取得 |
-| プロジェクト管理 | SongListの取り込み、素材の参照管理、CSV・SongList出力、プロジェクト保存、自動保存・復旧 |
+| プロジェクト管理 | SongListの新規作成・取り込み、素材の参照管理、CSV・SongList出力、プロジェクト保存、自動保存・復旧 |
 | UI | サブウィンドウのドッキング・分離、配置の保存・復元 |
 
 ## 動作環境
@@ -56,7 +56,7 @@ Release の Assets にある配布ZIPを使用してください。GitHub が自
 ### ファイル構成
 
 ```text
-DCM-Controller_v0.9.0-beta.1.zip
+DCM-Controller_v0.9.0-beta.2.zip
 ├── DCM-Controller.exe
 └── BepInEx/
     └── plugins/
@@ -76,13 +76,20 @@ DCM-Controller_v0.9.0-beta.1.zip
 
 ### 1. 楽曲・素材の登録
 
-「ファイル」→「新規作成」でプロジェクトを作成します。「SongList XMLから楽曲を取り込む」で既存のSongListを選び、制作対象の楽曲を取り込みます。必要に応じて、Project Assetsへ音源・CSV・ANM等を追加してください。
+「ファイル」→「新規作成」でプロジェクトを作成します。
+
+- 新しい楽曲を制作する場合は「SongList XMLを新規作成」を選びます。DCMのsongListフォルダ直下の未使用XML名、同じDCMのsong配下の既存素材フォルダ、OGG音源、song labelを指定してください。既存SongListへの楽曲追加には対応していません。
+- 既存楽曲を編集する場合は「SongList XMLから楽曲を取り込む」で制作対象を選択します。
+
+必要に応じて、Project Assetsへ音源・CSV・ANM等を追加してください。
 
 Project Assets では楽曲、song label、folder、素材の状態、SongListへの採用（ON/OFF）を管理できます。
 
 ### 2. タイムラインで演出を編集する
 
 Timeline の「トラック追加」で必要なCSVの種類を選択し、「キー追加」で編集します。既存CSVのキーも編集できます。
+
+メイド・男Poseでは対象スロットを指定すると、DCM項目と推奨ファイル名（`pose_maid_0.csv`、`pose_man_0.csv` など）が連動します。既存のCSV名は変更されません。
 
 キーを選択すると「CSVキーフレーム編集」で値を変更できます。「確定」で編集内容を反映します。カメラ・Poseの追加列はそれぞれの追加設定から編集してください。
 
