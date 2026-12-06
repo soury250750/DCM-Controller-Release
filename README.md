@@ -7,15 +7,17 @@
 DCM-Controller は DCM を置き換えるものではありません。DCM の既存の楽曲再生機能とファイル形式を利用する外部エディターです。
 
 > [!IMPORTANT]
-> 現在はベータテスト配布の準備中です。実際の楽曲制作を通じた不具合の発見と操作性の改善を目的としています。既存作品のバックアップを取ってからご利用ください。
+> 現在はベータテスト版を配布しています。実際の楽曲制作を通じた不具合の発見と操作性の改善を目的としています。既存作品のバックアップを取ってからご利用ください。
 
 ## ダウンロード
 
-配布ZIPは [Releases](https://github.com/soury250750/DCM-Controller-Release/releases) に掲載予定です。
+配布ZIPは [Releases](https://github.com/soury250750/DCM-Controller-Release/releases) から入手できます。
 
-初回配布予定：**v0.9.0-beta.1**（EXEの画面上のバージョン表記は `v0.9.0-dev-r2-r2`、Bridge は `0.0.30`）。
+初回配布版：**v0.9.0-beta.1**（EXEの画面上のバージョン表記は `v0.9.0-dev-r2-r2`、Bridge は `0.0.30`）。
 
-公開後は Release の Assets にある `DCM-Controller_v0.9.0-beta.1.zip` をダウンロードしてください。GitHub が自動生成する「Source code (zip)」はツールの配布ZIPではありません。
+[**DCM-Controller_v0.9.0-beta.1.zip をダウンロード**](https://github.com/soury250750/DCM-Controller-Release/releases/download/v0.9.0-beta.1/DCM-Controller_v0.9.0-beta.1.zip)
+
+Release の Assets にある配布ZIPを使用してください。GitHub が自動生成する「Source code (zip)」はツールの配布ZIPではありません。
 
 ## 主な機能
 
