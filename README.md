@@ -13,9 +13,9 @@ DCM-Controller は DCM を置き換えるものではありません。DCM の�
 
 配布ZIPは [Releases](https://github.com/soury250750/DCM-Controller-Release/releases) から入手できます。
 
-最新配布版：**v0.9.0-beta.2**（EXEの画面上のバージョン表記は `v0.9.0-beta.2-dev-r1`、Bridge は `0.0.30`）。
+最新配布版：**v0.9.0-beta.3**（EXEの画面上のバージョン表記は `v0.9.0-beta.3-dev-r1`、Bridge は `0.0.30`）。
 
-[**DCM-Controller_v0.9.0-beta.2.zip をダウンロード**](https://github.com/soury250750/DCM-Controller-Release/releases/download/v0.9.0-beta.2/DCM-Controller_v0.9.0-beta.2.zip)
+[**DCM-Controller_v0.9.0-beta.3.zip をダウンロード**](https://github.com/soury250750/DCM-Controller-Release/releases/download/v0.9.0-beta.3/DCM-Controller_v0.9.0-beta.3.zip)
 
 Release の Assets にある配布ZIPを使用してください。GitHub が自動生成する「Source code (zip)」はツールの配布ZIPではありません。
 
@@ -56,7 +56,7 @@ Release の Assets にある配布ZIPを使用してください。GitHub が自
 ### ファイル構成
 
 ```text
-DCM-Controller_v0.9.0-beta.2.zip
+DCM-Controller_v0.9.0-beta.3.zip
 ├── DCM-Controller.exe
 └── BepInEx/
     └── plugins/
@@ -93,11 +93,17 @@ Timeline の「トラック追加」で必要なCSVの種類を選択し、「�
 
 キーを選択すると「CSVキーフレーム編集」で値を変更できます。「確定」で編集内容を反映します。カメラ・Poseの追加列はそれぞれの追加設定から編集してください。
 
+新規のメイド・男Poseおよび通常カメラ（motion.csv）には0秒の初期キーが配置されます。既存CSVでも0秒のキーがない場合は補完されます。既存CSVへの補完は未出力編集として扱うため、DCMで使用する前に登録元への上書き保存などで反映してください。
+
+別のキーの数値を確認する場合は、タイムライン上のキーを右クリックし「キーを参照」を選択します。読み取り専用の参照パネルが開き、現在の未確定編集は保持されます。
+
 ゲームに接続している場合は「取得」メニューや対応するキー編集欄から、カメラ・Pose・表情に関する情報の取得・編集を行えます。取得する対象のメイド・男モデルやDCMスロットは確認してから操作してください。
 
 ### 3. ANM素材を探す
 
 「プロジェクト」→「ANM素材ブラウザ」を開き、DCMで出力した `ExportFileListAnm.txt` を「DCMリスト取込・更新」で読み込みます。外部フォルダのANMも検索・参照登録できます。
+
+検索語を入力して「検索」ボタンまたはEnterキーで検索を実行します。文字入力中は一覧を更新しません。空欄で検索すると文字検索の絞り込みを解除できます。
 
 対応するDCMリストのANMを選択し、適用対象を確認して「アニメーション再生」、またはダブルクリックで試写します。停止すると対象は既定ポーズへ変更され、再生前の姿勢には戻りません。
 
@@ -117,7 +123,7 @@ WAVの波形表示には追加ツールは不要です。OGGの波形を表示�
 - 「CSV出力」または「未出力csv出力」で編集済みCSVを出力します。元ファイルへ反映する場合は、明示的な上書き保存メニューを使用します。
 - 「SongList XMLを別名出力」または「SongList XMLを上書き保存」で楽曲設定・採用素材の参照を出力します。
 
-出力したファイルをDCMで読み込み、DCM側で楽曲を選択してから、Timelineの再生・停止や「現在位置から再生」で試写します。キーを編集しただけでDCM側に自動反映されるわけではありません。
+出力したファイルをDCMで読み込み、DCM側で楽曲を選択してから、Timelineの再生・停止や「現在位置から再生」で試写します。キーを編集しただけでDCM側に自動反映されるわけではありません。採用ONのPose CSVが空、0秒キーがない、または未出力などの場合は、SongList出力・Controllerからの再生前の整合性検査で中止されることがあります。DCM本体から直接再生する場合はこの検査の対象外です。
 
 ### 6. 自動保存・復旧
 
