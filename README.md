@@ -88,6 +88,8 @@ DCM-Controller_v0.9.0-beta.4.zip
 
 Project Assets では楽曲、song label、folder、素材の状態、SongListへの採用（ON/OFF）を管理できます。
 
+DCM-Controllerでは、DCMの機能である「リスト出力」から出力される「ExportFileListAll.txt」を参照します。使用前にこのファイルを生成しておいて下さい。
+
 ### 2. タイムラインで演出を編集する
 
 Timeline の「トラック追加」で必要なCSVの種類を選択し、「キー追加」で編集します。既存CSVのキーも編集できます。
